@@ -6,6 +6,8 @@ apic
 appdir
 appimage
 appinfo
+archflags
+archs
 asyncio
 atexit
 atof
@@ -25,12 +27,14 @@ conftest
 coveragerc
 coverallsapp
 covr
+cpython
 ctypes
 dashcam
 dataclasses
 datatable
 datatables
 debugpy
+delocate
 dispatchable
 docstrings
 doctree
@@ -43,6 +47,7 @@ esac
 esbenp
 esbonio
 excinfo
+extractall
 ffprobe
 filevers
 flathub
@@ -53,6 +58,8 @@ getenv
 globaltoc
 gsbty
 handoff
+hashlib
+hexdigest
 hoverxref
 htmlcov
 intersphinx
@@ -65,11 +72,13 @@ kwargs
 lastexitcode
 launchable
 lextudio
+libcrypto
 libera
 libjsonnet
 librsvg
 libsonnet
 linters
+lipo
 manylinux
 memchr
 mjpeg
@@ -122,6 +131,7 @@ regen
 ripgreprc
 rstcheck
 rsvg
+rustup
 sbclaude
 schemafile
 sdcard
@@ -131,12 +141,14 @@ setattr
 shellcheck
 shellformat
 shopt
+shutil
 signtool
 snapcore
 snapcraft
 soupsieve
 sphinxcontrib
 splitcue
+splitlines
 splitpoints
 splt
 srand
@@ -159,6 +171,9 @@ undrafted
 uniques
 unistd
 unsetenv
+urllib
+urlopen
+urlretrieve
 vars
 vendored
 venv
